@@ -1,7 +1,7 @@
 public class AppTest {
      public static void main(String[] args){
            int a=20;
-           int b=20;
+           int b=10;
            int sum=a+b;
            System.out.println("Testing Java Application");
             System.out.println("Vaue of a: "+a);
